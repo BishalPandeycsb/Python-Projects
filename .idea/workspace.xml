@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c3edb7fd-859f-468f-9233-1594b084f2ba" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Learning1.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Texttospeech.py" afterDir="false" />
-    </list>
+    <list default="true" id="c3edb7fd-859f-468f-9233-1594b084f2ba" name="Changes" comment="first text to speech message using multi threading" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -96,8 +89,17 @@
       <option name="presentableId" value="Default" />
       <updated>1768188760722</updated>
       <workItem from="1768188761803" duration="1853000" />
-      <workItem from="1768191456821" duration="2135000" />
+      <workItem from="1768191456821" duration="2470000" />
     </task>
+    <task id="LOCAL-00001" summary="first text to speech message using multi threading">
+      <option name="closed" value="true" />
+      <created>1768194098658</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1768194098658</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -113,6 +115,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first text to speech message using multi threading" />
+    <option name="LAST_COMMIT_MESSAGE" value="first text to speech message using multi threading" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Learning1$Texttospeech.coverage" NAME="Texttospeech Coverage Results" MODIFIED="1768193852187" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
